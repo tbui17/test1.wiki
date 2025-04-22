@@ -9,14 +9,7 @@
         <div style="font-weight: bold">ld</div>
     </td>
     <td>
-        <p>loads a data file.  Supported formats are csv, tsv, json, parquet and text.  
-The table name defaults to the file name.  
-If the path is not rooted, the file is searched for in path set by kusto.datapath  
-If the table already exists, it will not be reloaded unless the -f option is used.  
-When loading text files, a single column named 'Line' is created.  
-Examples:  
-.load c:\temp\data.csv  
-.load d.parquet data2</p>
+        <p>loads a data file.Supported formats are csv, tsv, json, parquet and text.The table name defaults to the file name.If the path is not rooted, the file is searched for in path set by kusto.datapathIf the table already exists, it will not be reloaded unless the -f option is used.When loading text files, a single column named 'Line' is created.Examples:.load c:\temp\data.csv.load d.parquet data2</p>
     </td>
 </tr>
 <tr> 
@@ -25,14 +18,7 @@ Examples:
         <div style="font-weight: bold">sv</div>
     </td>
     <td>
-        <p>save results to file.  
-Supported formats are csv,tsv,parquet.json,text  
-If the path is not rooted, the file is stored in kusto.datapath  
-If the name of the result is not specified, the most recent result is saved.  
-Examples:  
-.save c:\temp\data.csv #saves the most recent result to a csv file  
-.save d.parquet abc    #saves a named result called 'abc' to a parquet file  
-</p>
+        <p>save results to file.Supported formats are csv,tsv,parquet.json,textIf the path is not rooted, the file is stored in kusto.datapathIf the name of the result is not specified, the most recent result is saved.Examples:.save c:\temp\data.csv #saves the most recent result to a csv file.save d.parquet abc#saves a named result called 'abc' to a parquet file</p>
     </td>
 </tr>
 <tr> 
@@ -41,13 +27,7 @@ Examples:
         <div style="font-weight: bold"></div>
     </td>
     <td>
-        <p>sets a value in the settings table  
-Settings are used to control the behavior of the engine and can be used as internal variables  
-Use the .settings command to show the current value of all settings  
-Use the .knownsettings command to show the list of 'engine' settings  
-Examples:  
-.set csv.separator ;   #Tell csv loader to use semi-colon separated columns  
-.set col LongName      #Allow queries to reference 'LongName' using $col</p>
+        <p>sets a value in the settings tableSettings are used to control the behavior of the engine and can be used as internal variablesUse the .settings command to show the current value of all settingsUse the .knownsettings command to show the list of 'engine' settingsExamples:.set csv.separator ;#Tell csv loader to use semi-colon separated columns.set col LongName#Allow queries to reference 'LongName' using $col</p>
     </td>
 </tr>
 <tr> 
@@ -65,10 +45,7 @@ Examples:
         <div style="font-weight: bold"></div>
     </td>
     <td>
-        <p>lists all setting definitions known to the engine  
-Examples:  
-.knownsettings         #show all known settings  
-.knownsettings csv     #show known settings that related to csv processing</p>
+        <p>lists all setting definitions known to the engineExamples:.knownsettings#show all known settings.knownsettings csv#show known settings that related to csv processing</p>
     </td>
 </tr>
 <tr> 
@@ -77,12 +54,7 @@ Examples:
         <div style="font-weight: bold"></div>
     </td>
     <td>
-        <p>names and stores the previous result so that it can be used later without rerunning the query  
-Examples:  
-.push result1  
-... run some other queries....  
-.save data.csv result1  #save the earlier result to a file  
-</p>
+        <p>names and stores the previous result so that it can be used later without rerunning the queryExamples:.push result1... run some other queries.....save data.csv result1#save the earlier result to a file</p>
     </td>
 </tr>
 <tr> 
@@ -109,17 +81,7 @@ Examples:
         <div style="font-weight: bold">csvdata</div>
     </td>
     <td>
-        <p>loads data from formatted inline text and adds a table  
-The first line is assumed to be the header row.  Separators are inferred from  
-the first row and items are trimmed by default  
-Examples:  
-.addtable ages  
-Name   | Age  
-Alice  | 30  
-Bob    | 28  
-  
-The table name is optional and defaults to 'data' if not provided.  
-</p>
+        <p>loads data from formatted inline text and adds a tableThe first line is assumed to be the header row.Separators are inferred fromthe first row and items are trimmed by defaultExamples:.addtable agesName| AgeAlice| 30Bob| 28The table name is optional and defaults to 'data' if not provided.</p>
     </td>
 </tr>
 <tr> 
@@ -137,11 +99,7 @@ The table name is optional and defaults to 'data' if not provided.
         <div style="font-weight: bold">materialise,mat</div>
     </td>
     <td>
-        <p>saves a result back into the context as a table  
-Examples:  
-.materialize t                # materializes the last result as a table called 't'  
-.materialize t storedResult   # materializes a stored result as a table called 't'  
-</p>
+        <p>saves a result back into the context as a tableExamples:.materialize t# materializes the last result as a table called 't'.materialize t storedResult# materializes a stored result as a table called 't'</p>
     </td>
 </tr>
 <tr> 
@@ -150,9 +108,7 @@ Examples:
         <div style="font-weight: bold">syn,alias</div>
     </td>
     <td>
-        <p>Allows a table to be referred to using an alternate name  
-Examples:  
-.synonym ['awkward table name']  t   #allows the awkward table to be referred to as 't'</p>
+        <p>Allows a table to be referred to using an alternate nameExamples:.synonym ['awkward table name']t#allows the awkward table to be referred to as 't'</p>
     </td>
 </tr>
 <tr> 
@@ -170,22 +126,7 @@ Examples:
         <div style="font-weight: bold">ai</div>
     </td>
     <td>
-        <p>Runs a query against application insights  
-The resourceId is the full resourceId of the application insights instance which can be obtained  
-from the JSON View of the Insights resource in the Azure portal.  
-The timespan is a duration string which can be in the format of '7d', '30d', '1h' etc.  
-If not specified, the default is 24 hours.  
-  
-Examples:  
-.set appservice /subscriptions/12a....  
-.appinsights $appservice 7d  
-traces | where message contains 'error'  
-  
-.appinsights $appservice 30d  
-exceptions  
-| summarize count() by outerMessage  
-| render piechart  
-</p>
+        <p>Runs a query against application insightsThe resourceId is the full resourceId of the application insights instance which can be obtainedfrom the JSON View of the Insights resource in the Azure portal.The timespan is a duration string which can be in the format of '7d', '30d', '1h' etc.If not specified, the default is 24 hours.Examples:.set appservice /subscriptions/12a.....appinsights $appservice 7dtraces | where message contains 'error'.appinsights $appservice 30dexceptions| summarize count() by outerMessage| render piechart</p>
     </td>
 </tr>
 <tr> 
@@ -194,15 +135,7 @@ exceptions
         <div style="font-weight: bold"></div>
     </td>
     <td>
-        <p>starts building a report  
-Currently only the pptx format is supported  
-The template argument must point to a valid pptx file which will be used as a template  
-Examples:  
-.startreport pptx c:\reports\weeklytemplate.pptx  
-.addtoreport text *name-of-title-element* "my report"  
-.addtoreport image *name-of-image-element* storedresult1  
-.finishreport c:\reports\thisweek.pptx  
-</p>
+        <p>starts building a reportCurrently only the pptx format is supportedThe template argument must point to a valid pptx file which will be used as a templateExamples:.startreport pptx c:\reports\weeklytemplate.pptx.addtoreport text *name-of-title-element* "my report".addtoreport image *name-of-image-element* storedresult1.finishreport c:\reports\thisweek.pptx</p>
     </td>
 </tr>
 <tr> 
@@ -211,18 +144,7 @@ Examples:
         <div style="font-weight: bold"></div>
     </td>
     <td>
-        <p>add results to the active report  
-- Type must be one of image,table, text, or literal  
-- Element must be the name of an element in the template file.  If the element  
-is not found, a new element may be added at the end of the report  
-- ResultName is the name of a stored result, '_' to indicate the most recent result, or  
-left blank to use a result of the same name as the template element.  
-- For elements of type 'text', only cell (0,0) is used to generate the text.  
-- Type 'literal' is the same as 'text' except that the ResultName is treated as a literal string.  
-Examples:  
-.addtoreport image chart1 exceptionResult  
-.addtoreport literal title "this is the title of my report"  
-</p>
+        <p>add results to the active report- Type must be one of image,table, text, or literal- Element must be the name of an element in the template file.If the elementis not found, a new element may be added at the end of the report- ResultName is the name of a stored result, '_' to indicate the most recent result, orleft blank to use a result of the same name as the template element.- For elements of type 'text', only cell (0,0) is used to generate the text.- Type 'literal' is the same as 'text' except that the ResultName is treated as a literal string.Examples:.addtoreport image chart1 exceptionResult.addtoreport literal title "this is the title of my report"</p>
     </td>
 </tr>
 <tr> 
@@ -240,12 +162,7 @@ Examples:
         <div style="font-weight: bold"></div>
     </td>
     <td>
-        <p>writes the supplied text to the output window.  This can be useful when executing a series of  
-long-running operations.  
-  
-Examples:  
-echo "starting long-running query"  
-</p>
+        <p>writes the supplied text to the output window.This can be useful when executing a series oflong-running operations.Examples:echo "starting long-running query"</p>
     </td>
 </tr>
 <tr> 
@@ -254,23 +171,7 @@ echo "starting long-running query"
         <div style="font-weight: bold"></div>
     </td>
     <td>
-        <p>pivots columns into rows  
-  
-The pivotColumnsToRows command is useful for transforming data that has multiple columns  
-that would be better expressed as a single column with a type value.  
-For example, this table  
-Year | Sea | Land | Air  
-2020 | 100 | 200  | 300  
-  
-might be better expressed as  
-Year | Mode | Distance  
-2020 | Sea  | 100  
-2020 | Land | 200  
-2020 | Air  | 300  
-  
-.pivotColumnsToRows --Columns  Sea Land Air --ValuesInto Distance --ColumnNamesInto Mode  
-  
-</p>
+        <p>pivots columns into rowsThe pivotColumnsToRows command is useful for transforming data that has multiple columnsthat would be better expressed as a single column with a type value.For example, this tableYear | Sea | Land | Air2020 | 100 | 200| 300might be better expressed asYear | Mode | Distance2020 | Sea| 1002020 | Land | 2002020 | Air| 300.pivotColumnsToRows --ColumnsSea Land Air --ValuesInto Distance --ColumnNamesInto Mode</p>
     </td>
 </tr>
 <tr> 
@@ -279,27 +180,7 @@ Year | Mode | Distance
         <div style="font-weight: bold"></div>
     </td>
     <td>
-        <p>pivots values in a column into new column names  
-  
-The pivotRowsToColumns command is useful for transforming data that is split across  
-multiple rows into a single row.  
-For example, this table  
-Year | Mode | Distance  
-2020 | Sea  | 100  
-2020 | Land | 200  
-2020 | Air  | 300  
-  
-can be collapsed into  
-  
-Year | Sea | Land | Air  
-2020 | 100 | 200  | 300  
-  
-using pivotRowsToColumns --as --columnsFrom Mode --valueFrom Distance  
-  
-Usage:  
-.pivotRowsToColumns [result-name] --as new_table_name --columnsFrom Mode --ValueFrom Distance  
-  
-</p>
+        <p>pivots values in a column into new column namesThe pivotRowsToColumns command is useful for transforming data that is split acrossmultiple rows into a single row.For example, this tableYear | Mode | Distance2020 | Sea| 1002020 | Land | 2002020 | Air| 300can be collapsed intoYear | Sea | Land | Air2020 | 100 | 200| 300using pivotRowsToColumns --as --columnsFrom Mode --valueFrom DistanceUsage:.pivotRowsToColumns [result-name] --as new_table_name --columnsFrom Mode --ValueFrom Distance</p>
     </td>
 </tr>
 <tr> 
@@ -308,12 +189,7 @@ Usage:
         <div style="font-weight: bold"></div>
     </td>
     <td>
-        <p>Sets the value in cell 0,0 of the named result as a value in the settings table  
-Examples:  
-print format_datetime(now(),'yyyy-MM-dd')  
-.setscalar file  
-.save $(file).csv earlier_result  
-</p>
+        <p>Sets the value in cell 0,0 of the named result as a value in the settings tableExamples:print format_datetime(now(),'yyyy-MM-dd').setscalar file.save $(file).csv earlier_result</p>
     </td>
 </tr>
 <tr> 
@@ -322,9 +198,7 @@ print format_datetime(now(),'yyyy-MM-dd')
         <div style="font-weight: bold"></div>
     </td>
     <td>
-        <p>loads multiple tables from an excel spreadsheet.  
-Tables are named after the worksheet that contains them, with an optional prefix.  
-</p>
+        <p>loads multiple tables from an excel spreadsheet.Tables are named after the worksheet that contains them, with an optional prefix.</p>
     </td>
 </tr>
 <tr> 
@@ -405,8 +279,7 @@ Tables are named after the worksheet that contains them, with an optional prefix
         <div style="font-weight: bold"></div>
     </td>
     <td>
-        <p>Sleep for a number of seconds (default is 1)  
-Primarily used for testing but could be used for a basic slide-show</p>
+        <p>Sleep for a number of seconds (default is 1)Primarily used for testing but could be used for a basic slide-show</p>
     </td>
 </tr>
 <tr> 
@@ -424,9 +297,7 @@ Primarily used for testing but could be used for a basic slide-show</p>
         <div style="font-weight: bold"></div>
     </td>
     <td>
-        <p>Shows a list of available commands or help for a specific command  
-.help            for a summary of all commands  
-.help *command*  for details of a specific command</p>
+        <p>Shows a list of available commands or help for a specific command.helpfor a summary of all commands.help *command*for details of a specific command</p>
     </td>
 </tr>
 </table>

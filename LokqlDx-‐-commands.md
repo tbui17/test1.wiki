@@ -4,7 +4,7 @@
     <th style="font-weight: bold">HelpText</th>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">load</p>
         <p style="font-weight: bold">ld</p>
     </td>
@@ -13,7 +13,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">save</p>
         <p style="font-weight: bold">sv</p>
     </td>
@@ -22,7 +22,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">set</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -31,7 +31,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">settings</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -40,7 +40,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">knownsettings</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -49,7 +49,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">push</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -58,7 +58,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">pull</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -67,7 +67,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">results</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -76,7 +76,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">addtable</p>
         <p style="font-weight: bold">csvdata</p>
     </td>
@@ -85,7 +85,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">listtables</p>
         <p style="font-weight: bold">ls,alltables,at</p>
     </td>
@@ -94,7 +94,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">materialize</p>
         <p style="font-weight: bold">materialise,mat</p>
     </td>
@@ -103,7 +103,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">synonym</p>
         <p style="font-weight: bold">syn,alias</p>
     </td>
@@ -112,7 +112,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">fileFormats</p>
         <p style="font-weight: bold">fmts</p>
     </td>
@@ -121,7 +121,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">appinsights</p>
         <p style="font-weight: bold">ai</p>
     </td>
@@ -130,7 +130,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">startreport</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -139,7 +139,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">addtoreport</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -148,7 +148,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">finishreport</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -157,7 +157,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">echo</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -166,7 +166,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">pivotColumnsToRows</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -175,7 +175,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">pivotRowsToColumns</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -184,7 +184,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">setscalar</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -193,7 +193,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">loadexcel</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -202,7 +202,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">render</p>
         <p style="font-weight: bold">ren</p>
     </td>
@@ -211,7 +211,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">exit</p>
         <p style="font-weight: bold">quit</p>
     </td>
@@ -220,7 +220,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">display</p>
         <p style="font-weight: bold">d</p>
     </td>
@@ -229,7 +229,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">run</p>
         <p style="font-weight: bold">script,r</p>
     </td>
@@ -238,7 +238,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">savequery</p>
         <p style="font-weight: bold">sq</p>
     </td>
@@ -247,7 +247,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">query</p>
         <p style="font-weight: bold">q</p>
     </td>
@@ -256,7 +256,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">define</p>
         <p style="font-weight: bold">def</p>
     </td>
@@ -265,7 +265,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">macro</p>
         <p style="font-weight: bold">m</p>
     </td>
@@ -274,7 +274,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">sleep</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -283,7 +283,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">copilot</p>
         <p style="font-weight: bold"></p>
     </td>
@@ -292,7 +292,7 @@
     </td>
 </tr>
 <tr> 
-    <td style="display: flex; flex-direction: column; align-items: center;  border-bottom: none; border-left: none; border-right: none;">
+    <td style="border-bottom: none; border-left: none; border-right: none; top:50%; left:50%;">
         <p style="font-weight: bold">help</p>
         <p style="font-weight: bold"></p>
     </td>

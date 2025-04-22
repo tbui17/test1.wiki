@@ -1,7 +1,7 @@
 <table>
 <tr>
-    <th style="font-weight: bold">Name</th>
-    <th style="font-weight: bold">HelpText</th>
+    <th style="font-weight: bold">Name / Alias</th>
+    <th style="font-weight: bold">Details</th>
 </tr>
 <tr> 
     <td style="border: none; border-top: solid;">

@@ -530,4 +530,19 @@ Primarily used for testing but could be used for a basic slide-show</code>
     <code>start/run copilot</code> 
 </section>
     </td>
+</tr>
+<tr> 
+    <td style="border: none; border-top: solid;">
+        <div>
+    <div style="font-weight: bold">help</div>
+    <div style="font-weight: bold"></div>
+</div>
+    </td>
+    <td>
+        <section>
+    <code>Shows a list of available commands or help for a specific command
+.help            for a summary of all commands
+.help *command*  for details of a specific command</code> 
+</section>
+    </td>
 </tr></table>

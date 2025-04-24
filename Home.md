@@ -5,3 +5,4 @@ Welcome to the kusto-loco wiki!
 ### New Content
 ### New Content
 ### New Content
+### New Content

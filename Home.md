@@ -3,3 +3,4 @@ Welcome to the kusto-loco wiki!
 [![NuGet](https://img.shields.io/nuget/dt/kustoloco.core?label=Nuget)](https://www.nuget.org/packages/kustoloco.core/) 
 ### New Content
 ### New Content
+### New Content
